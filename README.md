@@ -1,6 +1,6 @@
 <div align="center">
 
-![Awesome AI Engineering Banner](assets/banner.svg)
+![Cybervie.ai — Awesome AI Engineering](assets/banner.png)
 
 # 🚀 Cybervie.ai — Awesome AI Engineering
 
