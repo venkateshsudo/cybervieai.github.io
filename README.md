@@ -314,6 +314,7 @@ Fine-tune when: style / format / domain / smaller task-specific model beats prom
 - [Langfuse — Open Source LLM Observability](https://langfuse.com/)
 - [Helicone](https://www.helicone.ai/)
 - [Arize Phoenix](https://github.com/Arize-ai/phoenix)
+- [NeoMundi — Compare n8n Mission Observations](https://github.com/neomundi-io/n8n-nodes-neomundi)
 
 ---
 
